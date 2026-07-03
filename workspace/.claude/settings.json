@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "command": "bash ~/english-tutor/scripts/recap.sh"
+      }
+    ]
+  }
+}
