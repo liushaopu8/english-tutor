@@ -8,7 +8,7 @@ Sir 的英语词汇总索引。所有落盘的单词都必须在这里有一行�
 
 | word | week | reviewed | last | difficulty |
 |---|---|---|---|---|
-| arbitrary | 2026-W27 | 0 | 2026-07-02 | toefl |
+| arbitrary | 2026-W27 | 1 | 2026-07-03 | toefl |
 | caveats | 2026-W27 | 0 | 2026-07-02 | ielts |
 | deliberately-deferred | 2026-W27 | 0 | 2026-07-02 | casual |
 | gauge | 2026-W27 | 1 | 2026-07-02 | ielts |
